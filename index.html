@@ -322,9 +322,9 @@
 </nav>
 
 <p class="sob-titulo">
-  <strong>Última atualização: novembro de 2026 | Versão 3.0</strong><br>
+  <strong>Última atualização: dezembro de 2026 | Versão 3.1</strong><br>
   Conjunto de documentos legais aceito no aplicativo:
-  <code>2026.11-v7</code> — é este código, e não o número da versão do app,
+  <code>2026.12-v8</code> — é este código, e não o número da versão do app,
   que identifica o texto que a usuária aceitou.<br>
   Texto da versão do FertiCheck com assinatura (posterior à 3.5.2+32).
 </p>
@@ -451,12 +451,8 @@
   <li>Arquivos que você mesma exportar (JSON ou PDF do gráfico) saem dessa
     proteção: uma vez compartilhados, ficam sujeitos ao aplicativo ou serviço
     de destino escolhido por você.</li>
-  <li>O arquivo do gráfico em PDF fica GUARDADO na área temporária do
-    aplicativo (privada, mas fora do banco cifrado) até a exportação seguinte,
-    quando é substituído. Isso é proposital: apagá-lo assim que a tela de
-    compartilhamento fecha fazia o anexo chegar cortado ao destino. Para
-    apagá-lo quando quiser, use “Apagar exportações guardadas” em Ajustes.
-    Desinstalar o aplicativo também remove esses arquivos.</li>
+  <li>O gráfico em PDF e a cópia em JSON ficam GUARDADOS na área temporária do aplicativo (privada, mas fora do banco cifrado) até a exportação seguinte, quando são substituídos. Isso é proposital: apagá-los assim que a tela de compartilhamento fecha fazia o anexo chegar cortado ao destino. Para apagá-los quando quiser, use “Apagar exportações guardadas” em Ajustes. Desinstalar o aplicativo também remove esses arquivos.</li>
+  <li>A cópia em JSON pode ser protegida por uma senha que você escolhe ao exportar (cifra AES-256). Com senha, ela só abre em Ajustes &gt; Importar uma cópia, digitando a senha; se você a esquecer, a cópia não abre mais, nem pelo FertiCheck. Sem senha, quem receber o arquivo consegue lê-lo.</li>
   <li>O aplicativo pelo qual você compartilhar pode manter uma cópia própria do
     arquivo, fora do alcance do FertiCheck.</li>
   <li>O aplicativo pode ser protegido por uma trava de digital/biometria ao
@@ -603,7 +599,7 @@
     O texto das seções 1 a 10 é reprodução literal de
     <code>LegalTexts.privacyPolicy</code>
     (<code>lib/core/constants/legal_texts.dart</code>), conjunto
-    <code>2026.11-v7</code> — a mesma política que a usuária lê e aceita dentro
+    <code>2026.12-v8</code> — a mesma política que a usuária lê e aceita dentro
     do FertiCheck. Ao alterar aquele texto, atualize esta página na mesma
     sessão e bumpe <code>LegalTexts.documentsVersion</code>: uma página pública
     que não bate com o que o app mostra é pior que nenhuma.
