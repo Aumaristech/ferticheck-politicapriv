@@ -322,9 +322,9 @@
 </nav>
 
 <p class="sob-titulo">
-  <strong>Última atualização: dezembro de 2026 | Versão 3.1</strong><br>
+  <strong>Última atualização: 14 de dezembro de 2026 | Versão 3.2</strong><br>
   Conjunto de documentos legais aceito no aplicativo:
-  <code>2026.12-v8</code> — é este código, e não o número da versão do app,
+  <code>2026.12-v9</code> — é este código, e não o número da versão do app,
   que identifica o texto que a usuária aceitou.<br>
   Texto da versão do FertiCheck com assinatura (posterior à 3.5.2+32).
 </p>
@@ -344,12 +344,7 @@
   tratamento dos seus dados pessoais em conformidade com a LGPD
   (Lei nº 13.709/2018).
 </p>
-<p>
-  O controlador dos dados pessoais é Aumaristech, desenvolvedor do
-  aplicativo, identificado no perfil da Play Store. Contato:
-  <a href="mailto:aumaristech@gmail.com">aumaristech@gmail.com</a> (também em
-  Ajustes &gt; Contato do Controlador).
-</p>
+<p>O controlador dos dados pessoais é Aumaristech, desenvolvedor do aplicativo, identificado no perfil do aplicativo na Google Play e na App Store. Contato: <a href="mailto:aumaristech@gmail.com">aumaristech@gmail.com</a> (também em Ajustes &gt; Contato do Controlador).</p>
 
 <span id="controlador"></span>
 
@@ -434,18 +429,14 @@
   <li>O banco é CIFRADO, com chave exclusiva da sua instalação, guardada no
     armazenamento seguro do sistema operacional. Nem o desenvolvedor nem outro
     aplicativo têm acesso a ela.</li>
-  <li>O aplicativo é instalado SEM permissão de acesso à internet: o próprio
-    sistema operacional impede qualquer envio de dados.</li>
+  <li>No Android, o aplicativo é instalado SEM permissão de acesso à internet: o próprio sistema operacional impede qualquer envio de dados.</li>
+  <li>No iPhone, o sistema não tem uma permissão de internet que possa ser retirada. Lá, a garantia é o próprio aplicativo: ele não tem nenhuma função de conexão nem servidor para onde mandar dados.</li>
+  <li>No iPhone, o banco fica marcado para NÃO entrar no backup do iCloud nem no backup feito pelo computador. No Android, o backup automático está desativado para o aplicativo.</li>
   <li>O FertiCheck NÃO envia dados para servidores externos. O aplicativo não
     possui servidor, conta de usuária, login nem sincronização em nuvem.</li>
   <li>O FertiCheck NÃO tem acesso remoto aos dados armazenados.</li>
-  <li>A assinatura é conferida pelo aplicativo Play Store do próprio aparelho,
-    que é quem se comunica com o Google. O FertiCheck em si continua sem acesso
-    à internet.</li>
-  <li>Não utilizamos analytics, rastreamento, publicidade nem serviços de
-    terceiros, com uma única exceção: a cobrança da assinatura pelo Google Play
-    (<a href="#s7">seção 7</a>). As fontes tipográficas são embutidas no aplicativo, sem download
-    em tempo de execução.</li>
+  <li>A assinatura é conferida pela loja do próprio aparelho (Play Store no Android, App Store no iPhone), que é quem se comunica com o Google ou a Apple. O FertiCheck em si não envia nada pela internet.</li>
+  <li>Não utilizamos analytics, rastreamento, publicidade nem serviços de terceiros, com uma única exceção: a cobrança da assinatura pela loja de aplicativos (seção 7). As fontes tipográficas são embutidas no aplicativo, sem download em tempo de execução.</li>
   <li>Os dados são mantidos até que você os exclua. Não há exclusão automática.
     Desinstalar o aplicativo remove o banco e a chave.</li>
   <li>Arquivos que você mesma exportar (JSON ou PDF do gráfico) saem dessa
@@ -524,25 +515,12 @@
 </p>
 
 <h3 id="assinatura">Assinatura e pagamento — o único serviço de terceiros</h3>
-<p>
-  O FertiCheck é oferecido por assinatura (mensal ou anual), contratada e paga
-  exclusivamente pelo sistema oficial de cobrança do Google Play (Google Play
-  Billing). É a ÚNICA integração do aplicativo com um serviço externo.
-</p>
+<p>O FertiCheck é oferecido por assinatura (mensal ou anual), contratada e paga exclusivamente pelo sistema oficial de cobrança da loja onde você instalou o aplicativo: o Google Play (Google Play Billing) no Android ou a App Store (compras dentro do app da Apple) no iPhone. É a ÚNICA integração do aplicativo com um serviço externo.</p>
 <ul>
-  <li>Quem trata os dados do pagamento (conta Google, forma de pagamento,
-    histórico de compras) é o Google, conforme a
-    <a href="https://policies.google.com/privacy?hl=pt-BR">política de privacidade do próprio Google</a>.
-    O FertiCheck não vê nem guarda o número do seu cartão ou outro meio de
-    pagamento.</li>
-  <li>O aplicativo pergunta ao Google Play, no próprio aparelho, apenas se há
-    uma assinatura ativa. Recebe de volta só essa resposta e os dados da compra
-    (produto, data e situação), necessários para liberar o uso.</li>
-  <li>NENHUM registro do seu ciclo, nota ou dado de saúde é enviado ao Google
-    ou a qualquer outra pessoa por causa da assinatura.</li>
-  <li>Assinar, cancelar e pedir reembolso são feitos no Google Play (Play Store
-    &gt; Pagamentos e assinaturas). Se a assinatura acabar, você continua
-    podendo ver, exportar e eliminar tudo o que registrou.</li>
+  <li>Quem trata os dados do pagamento (conta Google ou Apple ID, forma de pagamento, histórico de compras) é a loja — o Google ou a Apple —, conforme a política de privacidade de cada uma. O FertiCheck não vê nem guarda o número do seu cartão ou outro meio de pagamento.</li>
+  <li>O aplicativo pergunta à loja, no próprio aparelho, apenas se há uma assinatura ativa. Recebe de volta só essa resposta e os dados da compra (produto, data e situação), necessários para liberar o uso.</li>
+  <li>NENHUM registro do seu ciclo, nota ou dado de saúde é enviado ao Google, à Apple ou a qualquer outra pessoa por causa da assinatura.</li>
+  <li>Assinar, cancelar e pedir reembolso são feitos na própria loja: no Android, Play Store &gt; Pagamentos e assinaturas; no iPhone, Ajustes &gt; [seu nome] &gt; Assinaturas (o reembolso é pedido à Apple, em reportaproblem.apple.com). Se a assinatura acabar, você continua podendo ver, exportar e eliminar tudo o que registrou.</li>
   <li>Base legal: execução de contrato do qual você é parte (LGPD, Art. 7º,
     V).</li>
 </ul>
@@ -570,12 +548,7 @@
 
 <h2 id="s9">9. Incidentes de segurança</h2>
 
-<p>
-  Em caso de incidente de segurança relevante no aplicativo (vulnerabilidade no
-  código que possa afetar dados locais), o desenvolvedor se compromete a
-  notificar os usuários por meio de atualização do app e/ou aviso na Play
-  Store, conforme Art. 48 da LGPD.
-</p>
+<p>Em caso de incidente de segurança relevante no aplicativo (vulnerabilidade no código que possa afetar dados locais), o desenvolvedor se compromete a notificar os usuários por meio de atualização do app e/ou aviso na página do aplicativo na loja (Google Play ou App Store), conforme Art. 48 da LGPD.</p>
 
 <h2 id="s10">10. Alterações e contato</h2>
 
@@ -599,7 +572,7 @@
     O texto das seções 1 a 10 é reprodução literal de
     <code>LegalTexts.privacyPolicy</code>
     (<code>lib/core/constants/legal_texts.dart</code>), conjunto
-    <code>2026.12-v8</code> — a mesma política que a usuária lê e aceita dentro
+    <code>2026.12-v9</code> — a mesma política que a usuária lê e aceita dentro
     do FertiCheck. Ao alterar aquele texto, atualize esta página na mesma
     sessão e bumpe <code>LegalTexts.documentsVersion</code>: uma página pública
     que não bate com o que o app mostra é pior que nenhuma.
